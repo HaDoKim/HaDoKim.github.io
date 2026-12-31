@@ -3,7 +3,7 @@ title: "어린이 버스 하차 알림 앱"
 description: "아이가 버스에서 내릴 정거장을 놓치지 않게, 남은 정거장을 보여 주고 내리기 전에 소리·진동·음성으로 알려 주는 안드로이드 앱. 가족 휴대폰에서 탑승 시험 중입니다."
 date: 2026-12-31
 stack: ["C#", ".NET MAUI", "Android", "GPS", "공공 버스 API", "xUnit"]
-featured: false
+featured: true
 draft: false
 ---
 
